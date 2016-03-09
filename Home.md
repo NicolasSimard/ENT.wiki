@@ -1,4 +1,4 @@
-1. # About
+# About
 The ENT repo contains many number theory experiments. Most of the code is written in the GP scripting language. You can read the [PARI/GP documentation](http://pari.math.u-bordeaux.fr/doc.html) or consult the [PARI/GP refence](http://pari.math.u-bordeaux.fr/dochtml/html.stable/) for more information.
 
 # Step-by-step guide to using the scripts on Windows
@@ -12,3 +12,4 @@ At this point, you should have PARI/GP installed on your computer. To use it, yo
     1. Navigate using the command line
 Using the `cd path\to\file` command, you can navigate to any folder on your system. For example if the command prompt opens in `"C:\Users\nicolas"`, I can reach the folder `"C:\Users\nicolas\GitHub\ENT"` by typing `cd GitHub` and then `cd ENT` or simply `cd GitHub\ENT`.
     2. Open a command prompt directly in a folder
+First open the folder in which you want to run the command prompt. Then press \<shift key\> + right click and choose "open command prompt here"
