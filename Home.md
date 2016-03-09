@@ -15,4 +15,4 @@ Using the `cd path\to\file` command, you can navigate to any folder on your syst
 
     2. Open a command prompt directly in a folder
 First open the folder in which you want to run the command prompt. Then press SHIFT + right click and choose "open command prompt here".
-
+![Opening command prompt in a specific folder.](https://github.com/NicolasSimard/ENT/blob/master/OpenCmdHere.JPG)
