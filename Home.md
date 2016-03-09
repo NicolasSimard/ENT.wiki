@@ -8,4 +8,4 @@ As mentioned above, most of the scripts in this repo are written in GP. To use t
 You can install PARI/GP directly by downloading the *self-installing distributions for windows* [here](http://pari.math.u-bordeaux.fr/download.html).
 
 2. Use PARI/GP
-At this point, you should have PARI/GP installed on your computer. To use it, you have many choices. You can first execute directly from the start menu (you should find a folder called Pari-x-y-z and an executable called gp in it). Another method is to run it from the command line. To do so, first open a terminal window(press Windows logo key + r and type cmd.exe). Then type pat
+At this point, you should have PARI/GP installed on your computer. To use it, you have many choices. You can first execute directly from the start menu (you should find a folder called Pari-x-y-z and an executable called gp in it). Another method is to run it from the command line. To do so, first open a terminal window(press \<Windows logo key + r\> and type cmd.exe). Then simply type '"path\to\file"' (for example on my machine)
